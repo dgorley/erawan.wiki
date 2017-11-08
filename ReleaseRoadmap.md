@@ -6,6 +6,12 @@ Erawan release are based around themes, such as an aspect of user-facing functio
 
 ## 0.1: ["Algonquin"](https://en.wikipedia.org/wiki/HMCS_Algonquin_(DDG_283))
 
+| Issue | Description | Assignee | Status |
+| --- | --- | --- | --- |
+| [#4](../../issues/4) | Add plugin for OpenSSL decryption | @dgorley | open |
+| [#5](../../issues/5) | Add plugin for backup directory polling | @dgorley | open |
+| [#6](../../issues/6) | Add plugin for email reporting | @dgorley | open |
+
 _TBD_
 
 ## 0.2: ["Bonaventure"](https://en.wikipedia.org/wiki/HMCS_Bonaventure_(CVL_22))
